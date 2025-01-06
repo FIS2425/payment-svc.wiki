@@ -59,13 +59,13 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 
 **Característica**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Frontend con rutas y navegación|[x]|Captura de una vista|
+|Frontend con rutas y navegación|[✅]|Captura de una vista|
 |Pruebas en interfaz de usuario|[ ]||
 |Materialized view para otros microservicios|[]|[]|
 |Cachés u optimización de acceso a datos|[]|[]()|
-|Consumo de API externa|[x]|[Stripe](meter url)|
-|Autenticación JWT|[x]|[Middleware](meter url)|
-|Circuit breaker|[x]|[CircuitBreaker](meter url)|
+|Consumo de API externa|[✅]|[Stripe](meter url)|
+|Autenticación JWT|[✅]|[Middleware](meter url)|
+|Circuit breaker|[✅]|[CircuitBreaker](meter url)|
 |Serverless adicional|[ ]||
 |Gestión de capacidad (throttling, toggles)|[ ]||
 ### **Aplicación Básica[](#aplicación-básica)**
@@ -73,32 +73,32 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 
 |<a name="user-content-aplicación-básica"></a>**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Integración completa entre microservicios|[ ]||
-|Frontend común que integre los frontends de microservicios|[ ]||
-|Pruebas de integración entre microservicios en CI/CD|[ ]||
-|Uso de un API Gateway avanzado|[ ]||
-|Sistema de comunicación asíncrona|[ ]||
-|Mecanismo de deshacer transacciones distribuidas|[ ]||
-|Customer Agreement documentado|[ ]||
+|Integración completa entre microservicios|[✅]||
+|Frontend común que integre los frontends de microservicios|[✅]||
+|Pruebas de integración entre microservicios en CI/CD|[]||
+|Uso de un API Gateway avanzado|[✅]||
+|Sistema de comunicación asíncrona|[]||
+|Mecanismo de deshacer transacciones distribuidas|[]||
+|Customer Agreement documentado|[✅]||
 |Presentación de 30 minutos|[ ]||
 ### **Aplicación Avanzada[](#aplicación-avanzada)**
 [](#aplicación-avanzada)
 
 |<a name="user-content-aplicación-avanzada"></a>**Característica**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Análisis de capacidad en Customer Agreement|[ ]||
-|Estudio de costes para cada plan|[ ]||
-|Documentación de API con Swagger (OpenAPI)|[ ]||
-|3+ características de aplicación avanzada|[ ]||
+|Análisis de capacidad en Customer Agreement|[✅]||
+|Estudio de costes para cada plan|[✅]||
+|Documentación de API con Swagger (OpenAPI)|[✅]||
+|3+ características de aplicación avanzada|[✅]||
 ||||
 ### **Hasta 5 puntos**
 
 
 |<a name="user-content-hasta-5-puntos"></a>**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Microservicio mínimo|[x]|Mostrado previamente|
-|CA de la aplicación con > 2 planes y con API externa|[x]|Enlace|
-|Doc de Resumen del microservicio|[x]|Contenido en la wiki|
+|Microservicio mínimo|[✅]|Mostrado previamente|
+|CA de la aplicación con > 2 planes y con API externa|[✅]|Enlace|
+|Doc de Resumen del microservicio|[✅]|Contenido en la wiki|
 |Vídeo del microservicio o app funcionando|[x]|Enlace al vídeo|
 |Presentación de 30 minutos por grupo|[x]|Enlace al pdf|
 ### **Hasta 7 puntos[](#hasta-7-puntos)**
@@ -106,8 +106,8 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 
 |<a name="user-content-hasta-7-puntos"></a>**Criterio**|**Cumplido**|**Evidencia**|
 | :-: | :-: | :-: |
-|Aplicación básica|[ x ]|Mostrado previamente|
-|3 Microservicio avanzado|[x]|Mostrado previamente|
+|Aplicación básica|[✅ ]|Mostrado previamente|
+|3 Microservicio avanzado|[✅]|Mostrado previamente|
 ### **Hasta 9 puntos[](#hasta-9-puntos)**
 [](#hasta-9-puntos)
 
