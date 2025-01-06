@@ -45,9 +45,9 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 |Autenticación|[✅]|[Middleware](https://github.com/FIS2425/authorization-svc/tree/main/src)|
 |Frontend|[✅]|[Frontend](https://github.com/FIS2425/frontend/tree/main)|
 |Desplegado y accesible|[✅] |(meter url)|
-|Versionado|[✅]|[API doc](meter url)|
-|Documentación de la API|[✅]|[Doc](meter url)|
-|MongoDB|[✅]|[Conexión](meter url)|
+|Versionado|[✅]|[API YAML](https://github.com/FIS2425/payment-svc/blob/develop/openapi.yaml)|
+|Documentación de la API|[✅]|[API](https://github.com/FIS2425/payment-svc/blob/develop/openapi.md)|
+|MongoDB|[✅]|[Conexión](https://github.com/FIS2425/payment-svc/blob/develop/src/config/index.js)|
 |Validación de los datos|[✅]|[Validación](meter url)|
 |GitFlow|[✅]|[Github](meter url)|
 |Github Actions|[✅]|[Actions](meter url)|
