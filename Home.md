@@ -18,7 +18,7 @@
 ## **Descripción del API Rest**
 **Descripción general**
 El **API REST de Payment Service** está diseñado para gestionar pagos y crear clínicas. 
-La informacion relativa a este microservicio se encuentra disponible en [Documentacion](openapi.md)
+La informacion relativa a este microservicio se encuentra disponible en [Documentacion](https://github.com/FIS2425/payment-svc/blob/develop/openapi.md)
 
 
 ## **Endpoints principales**
