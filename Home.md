@@ -43,7 +43,7 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 | --- | --- | --- |
 |API REST: GET, POST, PUT y DELETE|[✅]|[API](https://github.com/FIS2425/payment-svc/blob/develop/openapi.md)|
 |Autenticación|[✅]|[Middleware](https://github.com/FIS2425/authorization-svc/tree/main/src)|
-|Frontend|[✅]|(https://github.com/FIS2425/frontend/tree/main)|
+|Frontend|[✅]|[Frontend](https://github.com/FIS2425/frontend/tree/main)|
 |Desplegado y accesible|[✅] |(meter url)|
 |Versionado|[✅]|[API doc](meter url)|
 |Documentación de la API|[✅]|[Doc](meter url)|
