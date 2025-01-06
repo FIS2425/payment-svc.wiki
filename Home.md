@@ -41,7 +41,7 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 
 **Criterio**|**Cumplido**|**Evidencia**|
 | --- | --- | --- |
-|API REST: GET, POST, PUT y DELETE|[✅]|[API](meter url)|
+|API REST: GET, POST, PUT y DELETE|[✅]|[API](https://github.com/FIS2425/payment-svc/blob/develop/openapi.md)|
 |Autenticación|[✅]|[Middleware](meter url)|
 |Frontend|[✅]|Captura de una vista|
 |Desplegado y accesible|[✅] |(meter url)|
