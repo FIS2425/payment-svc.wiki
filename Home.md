@@ -41,18 +41,18 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 
 **Criterio**|**Cumplido**|**Evidencia**|
 | --- | --- | --- |
-|API REST: GET, POST, PUT y DELETE|[x]|[API](meter url)|
-|Autenticación|[x]|[Middleware](meter url)|
-|Frontend|[x]|Captura de una vista|
-|Desplegado y accesible|[x] |(meter url)|
-|Versionado|[ x ]|[API doc](meter url)|
-|Documentación de la API|[ x ]|[Doc](meter url)|
-|MongoDB|[ x ]|[Conexión](meter url)|
-|Validación de los datos|[ x ]|[Validación](meter url)|
-|GitFlow|[ x ]|[Github](meter url)|
-|Github Actions|[ x ]|[Actions](meter url)|
-|Docker|[ x ]|[Imagen](meter url)|
-|Pruebas de componente|[ x ]|[Pruebas](meter url)|
+|API REST: GET, POST, PUT y DELETE|[✅]|[API](meter url)|
+|Autenticación|[]|[Middleware](meter url)|
+|Frontend|[✅]|Captura de una vista|
+|Desplegado y accesible|[✅] |(meter url)|
+|Versionado|[✅]|[API doc](meter url)|
+|Documentación de la API|[✅]|[Doc](meter url)|
+|MongoDB|[✅]|[Conexión](meter url)|
+|Validación de los datos|[✅]|[Validación](meter url)|
+|GitFlow|[✅]|[Github](meter url)|
+|Github Actions|[✅]|[Actions](meter url)|
+|Docker|[✅]|[Imagen](meter url)|
+|Pruebas de componente|[✅]|[Pruebas](meter url)|
 |Pruebas de integración con la BDD|[ x ]|[Pruebas](meter url)|
 
 ### **Microservicio Avanzado**
