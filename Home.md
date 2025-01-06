@@ -42,7 +42,7 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 **Criterio**|**Cumplido**|**Evidencia**|
 | --- | --- | --- |
 |API REST: GET, POST, PUT y DELETE|[✅]|[API](meter url)|
-|Autenticación|[]|[Middleware](meter url)|
+|Autenticación|[✅]|[Middleware](meter url)|
 |Frontend|[✅]|Captura de una vista|
 |Desplegado y accesible|[✅] |(meter url)|
 |Versionado|[✅]|[API doc](meter url)|
