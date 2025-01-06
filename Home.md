@@ -48,11 +48,11 @@ La informacion relativa a este microservicio se encuentra disponible en [Documen
 |Versionado|[✅]|[API YAML](https://github.com/FIS2425/payment-svc/blob/develop/openapi.yaml)|
 |Documentación de la API|[✅]|[API](https://github.com/FIS2425/payment-svc/blob/develop/openapi.md)|
 |MongoDB|[✅]|[Conexión](https://github.com/FIS2425/payment-svc/blob/develop/src/config/index.js)|
-|Validación de los datos|[✅]|[Validación](meter url)|
-|GitFlow|[✅]|[Github](meter url)|
-|Github Actions|[✅]|[Actions](meter url)|
-|Docker|[✅]|[Imagen](meter url)|
-|Pruebas de componente|[✅]|[Pruebas](meter url)|
+|Validación de los datos|[✅]|[Validación](https://github.com/FIS2425/payment-svc/blob/develop/src/schemas/Clinic.js)|
+|GitFlow|[✅]|[Github](https://github.com/FIS2425/payment-svc/tree/develop)|
+|Github Actions|[✅]|[Actions](https://github.com/FIS2425/payment-svc/actions)|
+|Docker|[✅]|[Imagen](https://hub.docker.com/r/cloudmedix/payment)|
+|Pruebas de componente|[✅]|[Pruebas](https://github.com/FIS2425/paymentsvc/blob/develop/tests/integration/controllers/clinicController.test.js)|
 |Pruebas de integración con la BDD|[ x ]|[Pruebas](meter url)|
 
 ### **Microservicio Avanzado**
