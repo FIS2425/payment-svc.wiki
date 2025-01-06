@@ -9,7 +9,11 @@
 - Equipo 5: Daniel Arriaza Arriaza y Rafael González Castillero
 
 ## **Nivel de acabado**
-[COMPLETAR]
+| Categoría                          | Nivel de Acabado | 1-10 |
+|------------------------------------|------------------|------|
+| Microservicio Individual           |         |   |
+| Aplicación Completa                |                  |      |
+
 
 ## **Descripción del API Rest**
 **Descripción general**
